@@ -1,6 +1,5 @@
 Welcome to the EntityQueryLanguage wiki!
 
 ### Topics
-1. Writing queries
-1. Making data changes
+1. [Writing EQL queries](https://github.com/lukemurray/EntityQueryLanguage/wiki/Making-EQL-queries)
 
